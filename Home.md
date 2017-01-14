@@ -5,13 +5,13 @@ This is the First Robotics Competition (FRC) Team 172's, "The Northern Force", S
 
 ***
 
-# Functional Description
+## Functional Description
 
 
 ***
 
-# **Version and Change Log**
-## **Date       Programmer    Module(s)                           Description**
+## **Version and Change Log**
+### **Date       Programmer    Module(s)                           Description**
 
 
 
